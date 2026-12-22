@@ -1,0 +1,23 @@
+# Echte Zugangsdaten und Umgebungsvariablen – niemals veröffentlichen
+.env
+*.env
+!*.env.example
+!*.env.beispiel
+secrets/
+*.key
+*.pem
+
+# Daten aus Test-Installationen
+library/
+postgres/
+data/
+backups/
+
+# Google-Takeout-Exporte
+takeout-*.zip
+Takeout/
+
+# Systemdateien
+.DS_Store
+Thumbs.db
+desktop.ini
